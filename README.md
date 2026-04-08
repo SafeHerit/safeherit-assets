@@ -1,0 +1,2 @@
+# safeherit-assets
+SafeHerit
